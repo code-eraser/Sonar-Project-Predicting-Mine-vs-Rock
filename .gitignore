@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.csv  # Optional: Un-comment this if your dataset is huge or private
